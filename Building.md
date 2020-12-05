@@ -1,4 +1,4 @@
-# Building
+# Building Guide
 
 In this section, you can learn how to build this project yourself.
 
