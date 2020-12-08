@@ -10,7 +10,7 @@ The project was **not tested to support the RTL languages**, because the author 
 
 ### Additional Info
 
-**Localizations in this project using two-letter language-name codes**. Please pay attention to the lengths of your texts — some items in the UI have fixed dimensions.
+**Localizations in this project using two-letter language-name codes**. Please pay attention to the lengths of your texts — some items in the UI have fixed dimensions. Also, be extremely careful with special characters and parameters, such as ``{platform}``, ``\n``, or the name of the archive Icons ZIP. They should remain unchanged.
 
 ## Getting Started
 
@@ -33,7 +33,7 @@ It is up to you now, how you will translate your ARB file, there are many option
 I have prepared a simple 6 min video in which the whole process of translation via Google Sheets and Google Translate is displayed step by step:
 
 [![Video](https://i.vimeocdn.com/video/1008899984_1280x720.jpg)](https://vimeo.com/tsinis/l10n)
-Watch it [Vimeo](https://vimeo.com/tsinis/l10n) or [YouTube](https://youtu.be/N3Y5QfuTTOw)
+Watch it on [Vimeo](https://vimeo.com/tsinis/l10n) or [YouTube](https://youtu.be/N3Y5QfuTTOw)
 
 ### Localization Generation
 
@@ -41,7 +41,7 @@ Once you have the translation ready, initialize your language via the **"Add Loc
 
 ## Share
 
-Want to share your translation with others? Send PR, through a "Translation" template. 
+Want to share your translation with others? Send PR, through a ["Localization" template](https://github.com/tsinis/app_icon_tools/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md). 
 
 ## Links
 * [**Sheet with English translation**](https://docs.google.com/spreadsheets/d/15uItFpAdXKbVrkEroRc9RXAdy-wJOxO5lU_9rjm2YAs)
@@ -51,3 +51,4 @@ Want to share your translation with others? Send PR, through a "Translation" tem
 * [Language codes DB](http://cldr.unicode.org/index/cldr-spec/picking-the-right-language-code#TOC-Choosing-the-Base-Language-Code)
 * [Flutter Intl for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=localizely.flutter-intl)
 * [Flutter Intl for IntelliJ / Android Studio](https://plugins.jetbrains.com/plugin/13666-flutter-intl)
+* [Localization PR Template](https://github.com/tsinis/app_icon_tools/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md). 
