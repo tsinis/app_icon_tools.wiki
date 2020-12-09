@@ -40,7 +40,7 @@ The web version of this project exists only for evaluation purposes. Flutter for
 
 > Unfortunately, Flutter blocks the UI thread (when resizing images) in the web version, because no Isolates are available here. So yeah, this is normal behavior at the moment, anyway — exporting usually takes a few dozen seconds at max.
 
-* ** Бrowser suspects the downloaded archive with icons.**
+* **Browser suspects the downloaded archive with icons.**
 
 > There are no binaries or libraries in the archive, only pictures and configuration files. Build a project from the source code and check for yourself.
 
