@@ -13,10 +13,27 @@
   * [Apple macOS](#Apple-macOS)
   * [Linux](#Linux)
 * [Mobile](#Mobile)
+  * [General](#Mobile)
   * [Apple iPhone](#Apple-iPhone)
   * [Android](#Android)
 
 ## General
+
+* **How do I know if I changed all the icons or not?**
+
+> At this moment, you should have more than 30 files overwritten during replacement (if all platforms are enabled via `flutter config`). Specifically:
+
+| Platform | Overwrites |
+| ---- | ----------- |
+| Android (regular) | 5 |
+| iOS | 15 |
+| macOS | 7 |
+| Web| 3+ |
+| Windows | 1 |
+
+* **Icons have been created, but they have not changed!**
+
+> Your project was probably created in Flutter version 1.21 or older. For example, on older versions of Flutter, the icons for Android were saved in the folder "hdpi" but now they are stored in the folder "mipmap"; also, the Flutter Team sometimes changing the icon folders and files, depending on the Flutter version. If possible, please update the project runners to the most current version via deleting old runner folders and recreating them with `flutter create .` command from the root folder.
 
 * **What is the name of a generated archive (with icons)?**
 
@@ -87,6 +104,8 @@ The web version of this project exists only for evaluation purposes. Flutter for
 > To find the default location of the “Downloads” folder, please use these [official Ubuntu instructions](https://askubuntu.com/questions/608320/where-is-my-download-folder). Usually, it's: /`home/<username>/Downloads`
 
 ## Mobile
+
+### General
 
 ### Apple iPhone
 
