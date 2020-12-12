@@ -41,7 +41,13 @@ Once you have the translation ready, initialize your language via the **"Add Loc
 
 ## Share
 
-Want to share your translation with others? Send PR, through a ["Localization" template](https://github.com/tsinis/app_icon_tools/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md). 
+Want to share your translation with others? Please use [Localization Pull Request Template](https://github.com/tsinis/app_icon_tools/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md) by adding:
+
+``&template=pull_request_template.md``
+
+to the end of your PR URL in the browser's address bar, for example:
+
+``https://github.com/tsinis/app_icon_tools/compare/master...your_username:your_branch_name?expand=1&template=pull_request_template.md``
 
 ## Links
 * [**Sheet with English translation**](https://docs.google.com/spreadsheets/d/15uItFpAdXKbVrkEroRc9RXAdy-wJOxO5lU_9rjm2YAs)
