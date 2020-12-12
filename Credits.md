@@ -2,7 +2,7 @@
 
 The existence of this project is unthinkable without [Flutter](https://flutter.dev), as it is created mainly for apps made on it and the project itself is created with this incredible framework. Hat off.
 
-The project uses a large number of dependencies, as reinventing bikes is a bad idea.  Most of them are either Google, or I've contributed to them. Below you will find a list of them all, but especially I would like to thank [Rody Davis](https://github.com/rodydavis) and [Brendan Duncan](https://github.com/brendan-duncan) without their packages you would not read this. Thank you to all the authors!
+The project uses a large number of dependencies, as reinventing the wheels is a bad idea.  Most of them are either Google, or I've contributed to them. Below you will find a list of them all, but especially I would like to thank [Rody Davis](https://github.com/rodydavis) and [Brendan Duncan](https://github.com/brendan-duncan) without their packages you would not read this. Thank you to all the authors!
 
 
 | Name | Link |
