@@ -1,5 +1,4 @@
 # Hello and welcome to the App Icon Tools wiki!
-[![Video](https://i.vimeocdn.com/video/1012806613_1280x720.jpg)](https://youtu.be/MCuOIjPMY50)
 Take a quick overview at [Vimeo](https://vimeo.com/tsinis/app-icon-tools) or [YouTube](https://youtu.be/MCuOIjPMY50)
 
-More content will be added by the end of 2020.
+> The project is currently abandoned. Features that are already present should work without a problem, in downloadable releases, but no further support or development will be made here. I haven't updated the website hosting either.
